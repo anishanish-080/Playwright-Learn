@@ -1,0 +1,28 @@
+{
+  "name": "gpcadmin-tests",
+  "version": "1.0.0",
+  "description": "End-to-end Playwright tests for GPC Admin Panel",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:auth": "npx playwright test tests/auth/",
+    "test:dashboard": "npx playwright test tests/dashboard/",
+    "test:inventory": "npx playwright test tests/inventory/",
+    "test:sales": "npx playwright test tests/sales/",
+    "test:procurement": "npx playwright test tests/procurement/",
+    "test:finance": "npx playwright test tests/finance/",
+    "test:users": "npx playwright test tests/user-management/",
+    "test:content": "npx playwright test tests/content/",
+    "test:settings": "npx playwright test tests/settings/",
+    "test:reports": "npx playwright test tests/reports/",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:critical": "npx playwright test --grep @critical",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://gpcadmin-test.itrobes.in/"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

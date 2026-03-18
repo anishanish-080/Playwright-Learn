@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Playwright Tests in Headed Mode",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"test:headed"
+			],
+			"isBackground": false,
+			"group": "test"
+		}
+	]
+}
